@@ -17,9 +17,9 @@ JavaScript (ES6+): Vanilla JS for DOM manipulation and state management.
 Font Awesome: For intuitive status icons (Circle-dot for Pending, Circle-check for Completed).
 
 Project Structure:
-├── index.html   # The main structure of the application
-├── style.css    # Custom styles and responsive design
-├── script.js    # Application logic and local storage handling
-└── README.md    # Project documentation
+├──  README.md     # Project documentation 
+├──  index.html    # The main structure of the application  
+├── script.js      # Application logic and local storage handling
+└──  style.css     # Custom styles and responsive design
 
 
